@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sessions | IIT Bro</title>
+<title>Free C++ and Python sessions | IIT Bro</title>
 <meta name="description" content="Free C++ and Python sessions by your seniors, with notes, quizzes and Ask BRO beside every video.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%235b3df5%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3Ebro%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#0f1419">
+<meta name="theme-color" content="#090c12">
 <link rel="canonical" href="https://iitbro.com/sessions">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IIT Bro">
@@ -15,138 +15,155 @@
 <meta property="og:image" content="https://iitbro.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="guest">
 <a class="skip" href="#main">Skip to content</a>
 <div class="app">
-
   <nav class="sidebar" aria-label="Main">
-    <div class="logo">iitbro</div>
-    <a class="nav-link" href="#">Ask BRO</a>
-    <div class="nav-label">LEARN</div>
-    <a class="nav-link" href="#">Tutorials</a>
-    <a class="nav-link" href="#">Notes</a>
-    <a class="nav-link active" href="index.html"><span>Sessions</span><span class="new">NEW</span></a>
-    <a class="nav-link" href="#">Chapter Weightage</a>
-    <div class="nav-label">PRACTICE</div>
-    <a class="nav-link" href="#">PYQs</a>
-    <a class="nav-link" href="#">Mock Tests</a>
-    <div class="nav-label">CONNECT</div>
-    <a class="nav-link" href="#">Events</a>
-    <a class="nav-link" href="#">MentorX</a>
+    <div class="side-top">
+      <a class="logo" href="index.html" aria-label="IIT Bro"><i>iit</i>bro</a>
+      <button class="collapse" type="button" aria-label="Collapse sidebar" data-collapse><svg class="i" aria-hidden="true"><use href="icons.svg#i-collapse"/></svg></button>
+    </div>
+    <div class="side-nav">
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-chat"/></svg><span class="t">Ask BRO</span></a>
+      <div class="nav-label">LEARN</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-book"/></svg><span class="t">Tutorials</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-notes"/></svg><span class="t">Notes</span></a>
+      <a class="nav-link active" href="index.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="icons.svg#i-play"/></svg><span class="t">Sessions</span><span class="badge">NEW</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-chart"/></svg><span class="t">Chapter Weightage</span></a>
+      <div class="nav-label">PRACTICE</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-list"/></svg><span class="t">PYQs</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-clip"/></svg><span class="t">Mock Tests</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-file"/></svg><span class="t">Past Papers</span></a>
+      <div class="nav-label">PLAN</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-cap"/></svg><span class="t">College Predictor</span><span class="badge">NEW</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-swap"/></svg><span class="t">Marks vs Ranks</span></a>
+      <div class="nav-label">CONNECT</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-cal"/></svg><span class="t">Events</span><span class="badge">LIVE</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-users"/></svg><span class="t">MentorX</span></a>
+    </div>
+    <div class="side-foot">
+      <!-- TODO: replace with the real WhatsApp community invite link -->
+      <a class="join-wa" href="https://chat.whatsapp.com/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="icons.svg#i-whatsapp"/></svg><span class="t">Join community</span></a>
+      <a class="blog" href="#"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-blog"/></svg><span class="t">Blog</span></a>
+      <div class="copy">&copy; 2026 Upskill Leverage Private Limited</div>
+    </div>
   </nav>
 
-  <main class="main" id="main">
+  <div class="main">
     <header class="topbar">
-      <div class="crumbs">Learn / <strong>Sessions</strong></div>
-      <div class="topbar-right">
-        <span class="coins">500 coins</span>
-        <a class="btn btn-ghost" href="#">Join community</a>
-        <a class="btn btn-primary guest-only" href="#" data-signin>Sign in</a>
-        <span class="avatar" title="Click to sign out" data-signout>R</span>
+      <div class="stream">
+        <span class="lbl">Study stream</span>
+        <div class="select">
+          <select aria-label="Study stream">
+            <option>Select Board / Competitive Exam</option>
+            <option>JEE Main &amp; Advanced</option>
+          </select>
+          <svg class="i" aria-hidden="true"><use href="icons.svg#i-down"/></svg>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="btn btn-primary btn-sm guest-only" href="#" data-signin>Sign in</a>
+        <button class="user-btn" type="button" aria-label="Account" title="Account (demo: click to sign out)" data-signout><svg class="i" aria-hidden="true"><use href="icons.svg#i-user"/></svg><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-down"/></svg></button>
       </div>
     </header>
 
-    <section class="hero">
-      <div class="eyebrow">FREE LIVE SESSIONS AND RECORDINGS</div>
-      <h1>Learn C++ and Python from your seniors</h1>
-      <p>Watch the full sessions here, with notes, a quiz and Ask BRO beside every video. The first two sessions of each course need no login.</p>
-      <div class="row">
-        <button class="pill on" data-filter="all">All</button>
-        <button class="pill" data-filter="cpp">C++</button>
-        <button class="pill" data-filter="python">Python</button>
-        <button class="pill" data-filter="dsa">DSA</button>
-      </div>
-      <div class="row">
-        <a class="btn btn-primary" href="session.html">Start free session</a>
-        <a class="btn btn-ghost" href="#live">See live classes</a>
-      </div>
-    </section>
+    <main class="content" id="main">
 
-    <section class="section" id="live">
-      <article class="card">
-        <div class="tag gold">NEXT LIVE CLASS</div>
-        <div class="title">[Topic of the live class]</div>
-        <div class="sub">[Day, time] with [instructor name]</div>
-        <div class="row" style="align-items:center">
-          <a class="btn btn-primary" href="#">Register</a>
-          <span class="sub" style="font-size:13px">Reminder on WhatsApp or email</span>
-        </div>
-      </article>
-      <article class="card">
-        <div class="tag purple">CONTINUE WATCHING</div>
-        <div class="resume">
-          <div class="thumb-sm">
-            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#e8ebf1"/></svg>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">FREE LIVE SESSIONS AND RECORDINGS</span>
+          <h1>Learn C++ and Python <span class="grad">from your seniors</span></h1>
+          <p>Watch the full sessions here, with notes, a quiz and Ask BRO beside every video. The first 2 sessions of each course need no login.</p>
+          <div class="row">
+            <a class="btn btn-primary" href="session.html?s=1"><svg class="i" aria-hidden="true"><use href="icons.svg#i-play"/></svg>Start free session</a>
+            <a class="btn btn-ghost" href="#live"><svg class="i" aria-hidden="true"><use href="icons.svg#i-radio"/></svg>See live classes</a>
           </div>
+          <div class="features">
+            <span><svg class="i" aria-hidden="true"><use href="icons.svg#i-play"/></svg>Full recordings</span>
+            <span><svg class="i" aria-hidden="true"><use href="icons.svg#i-book"/></svg>Notes with every video</span>
+            <span><svg class="i" aria-hidden="true"><use href="icons.svg#i-chat"/></svg>Ask BRO beside the player</span>
+            <span><svg class="i" aria-hidden="true"><use href="icons.svg#i-sparkle"/></svg>A quiz after each session</span>
+          </div>
+        </div>
+        <div class="preview glass">
+          <div class="shot">
+            <div class="play-halo"><div class="play-dot"><svg class="i" aria-hidden="true"><use href="icons.svg#i-tri"/></svg></div></div>
+            <span class="shot-cap">C++ from scratch &middot; Session 1</span>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>3</b><span>Courses</span></div>
+            <div class="stat"><b>37</b><span>Sessions</span></div>
+            <div class="stat"><b>6</b><span>Free to start</span></div>
+          </div>
+        </div>
+      </section>
+
+      <a class="start glass" href="session.html?s=1">
+        <span class="tag">START HERE</span>
+        <div class="thumb"><svg class="i lg" aria-hidden="true"><use href="icons.svg#i-play"/></svg></div>
+        <div class="info">
+          <b>C++ from scratch: Session 1</b>
+          <span>Setup and first program</span>
+          <span class="chip"><svg class="i" aria-hidden="true"><use href="icons.svg#i-clock"/></svg>24 min &middot; free, no login</span>
+        </div>
+        <svg class="i" aria-hidden="true"><use href="icons.svg#i-right"/></svg>
+      </a>
+
+      <section aria-labelledby="courses-h">
+        <div class="sec-head">
           <div>
-            <div style="font-size:16px;font-weight:600">C++ from scratch: Session 2</div>
-            <div class="sub" style="font-size:13px;margin-top:4px">18 min left</div>
+            <h2 id="courses-h">Courses</h2>
+            <p>Pick a track. Every course opens with 2 free sessions.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filter courses">
+            <button class="pill on" type="button" data-filter="all">All</button>
+            <button class="pill" type="button" data-filter="cpp">C++</button>
+            <button class="pill" type="button" data-filter="python">Python</button>
+            <button class="pill" type="button" data-filter="dsa">DSA</button>
           </div>
         </div>
-        <div class="progress"><div style="width:45%"></div></div>
-        <div class="sub" style="font-size:13px">Shown to signed-in students. Visitors see the first free session instead.</div>
-      </article>
-    </section>
-
-    <section class="section col">
-      <h2>Courses</h2>
-      <div class="grid">
-        <article class="course" data-topic="cpp">
-          <div class="thumb">Thumbnail</div>
-          <div class="body">
-            <div class="name">C++ from scratch</div>
-            <div class="meta">12 sessions · 6 hours · Beginner</div>
-            <div class="free">First 2 sessions free, no login</div>
-            <a class="btn btn-primary" href="session.html">Start course</a>
-          </div>
-        </article>
-        <article class="course" data-topic="python">
-          <div class="thumb">Thumbnail</div>
-          <div class="body">
-            <div class="name">Python for beginners</div>
-            <div class="meta">10 sessions · 5 hours · Beginner</div>
-            <div class="free">First 2 sessions free, no login</div>
-            <a class="btn btn-primary" href="session.html">Start course</a>
-          </div>
-        </article>
-        <article class="course" data-topic="dsa">
-          <div class="thumb">Thumbnail</div>
-          <div class="body">
-            <div class="name">DSA in C++</div>
-            <div class="meta">15 sessions · 9 hours · Intermediate</div>
-            <div class="free">First 2 sessions free, no login</div>
-            <a class="btn btn-primary" href="session.html">Start course</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section">
-      <article class="card">
-        <div class="title" style="font-size:18px">Join the BRO community on WhatsApp</div>
-        <div class="sub">Doubts, new session alerts and live class links in one place.</div>
-        <a class="btn btn-ghost" style="align-self:flex-start" href="#">Join on WhatsApp</a>
-      </article>
-      <article class="card">
-        <div class="title" style="font-size:18px">Earn coins while you learn</div>
-        <div class="sub">Finish a session, take a quiz or invite a friend to earn coins. Spend them on Ask BRO and mock tests.</div>
-        <div style="font-size:14px;color:var(--gold);font-weight:600">Your balance: 500 coins</div>
-      </article>
-    </section>
-
-    <section class="section" style="padding-bottom:48px">
-      <form class="request" id="request-form">
-        <label for="topic">Request the next session</label>
-        <div class="row">
-          <input class="input" id="topic" type="text" placeholder="Which topic should we cover next?">
-          <button class="btn btn-primary" type="submit">Send</button>
+        <div class="grid">
+        <a class="course glass" data-topic="cpp" href="session.html?s=1">
+          <div class="code cpp"><div class="bar"><i></i><i></i><i></i><em>C++</em></div><div class="ln"><b>1</b><span>#include &lt;iostream&gt;</span></div><div class="ln"><b>2</b><span>int main() {</span></div><div class="ln"><b>3</b><span>  std::cout &lt;&lt; &quot;Hi&quot;;</span></div><div class="ln"><b>4</b><span>}</span></div></div>
+          <div class="level beg">BEGINNER</div>
+          <div class="name">C++ from scratch</div>
+          <div class="meta">12 sessions &middot; 6 hours</div>
+          <div class="foot"><span class="chip">First 2 free</span><span class="go">Start course <svg class="i sm" aria-hidden="true"><use href="icons.svg#i-right"/></svg></span></div>
+        </a>
+        <a class="course glass" data-topic="python" href="session.html?s=1">
+          <div class="code py"><div class="bar"><i></i><i></i><i></i><em>PYTHON</em></div><div class="ln"><b>1</b><span>def greet(name):</span></div><div class="ln"><b>2</b><span>    return f&quot;Hi {name}&quot;</span></div><div class="ln"><b>3</b><span></span></div><div class="ln"><b>4</b><span>print(greet(&quot;BRO&quot;))</span></div></div>
+          <div class="level beg2">BEGINNER</div>
+          <div class="name">Python for beginners</div>
+          <div class="meta">10 sessions &middot; 5 hours</div>
+          <div class="foot"><span class="chip">First 2 free</span><span class="go">Start course <svg class="i sm" aria-hidden="true"><use href="icons.svg#i-right"/></svg></span></div>
+        </a>
+        <a class="course glass" data-topic="dsa" href="session.html?s=1">
+          <div class="code dsa"><div class="bar"><i></i><i></i><i></i><em>DSA</em></div><div class="ln"><b>1</b><span>vector&lt;int&gt; a = {3, 1, 2};</span></div><div class="ln"><b>2</b><span>sort(a.begin(), a.end());</span></div><div class="ln"><b>3</b><span>// 1 2 3</span></div></div>
+          <div class="level mid">INTERMEDIATE</div>
+          <div class="name">DSA in C++</div>
+          <div class="meta">15 sessions &middot; 9 hours</div>
+          <div class="foot"><span class="chip">First 2 free</span><span class="go">Start course <svg class="i sm" aria-hidden="true"><use href="icons.svg#i-right"/></svg></span></div>
+        </a>
         </div>
-      </form>
-    </section>
-  </main>
+      </section>
+
+      <section class="live" id="live" aria-labelledby="live-h">
+        <div>
+          <span class="tag">NEXT LIVE CLASS</span>
+          <h3 id="live-h">Next class is being scheduled</h3>
+          <p>Join the community to get the date and link first.</p>
+        </div>
+        <div class="cta">
+          <a class="btn btn-white" href="https://chat.whatsapp.com/" target="_blank" rel="noopener">Get notified <svg class="i sm" aria-hidden="true"><use href="icons.svg#i-right"/></svg></a>
+          <span>Reminder on WhatsApp or email</span>
+        </div>
+      </section>
+
+    </main>
+  </div>
 </div>
 <script src="app.js"></script>
 </body>

@@ -3,161 +3,176 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Session 2: Variables and data types | C++ from scratch | IIT Bro</title>
-<meta name="description" content="C++ from scratch, Session 2: variables and data types. Watch free with notes, a quiz and Ask BRO.">
+<title>Setup and first program | C++ from scratch | IIT Bro</title>
+<meta name="description" content="C++ from scratch, session 1: setup and first program. Watch free with notes, a quiz and Ask BRO.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%235b3df5%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3Ebro%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#0f1419">
-<link rel="canonical" href="https://iitbro.com/sessions/cpp/variables-and-data-types">
+<meta name="theme-color" content="#090c12">
+<link rel="canonical" href="https://iitbro.com/sessions/cpp/setup-and-first-program">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IIT Bro">
-<meta property="og:title" content="Session 2: Variables and data types | C++ from scratch">
-<meta property="og:description" content="Free C++ session on variables and data types, with notes, a quiz and Ask BRO.">
+<meta property="og:title" content="Setup and first program | C++ from scratch | IIT Bro">
+<meta property="og:description" content="C++ from scratch, session 1: setup and first program. Watch free with notes, a quiz and Ask BRO.">
 <meta property="og:image" content="https://iitbro.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoObject","name":"Session 2: Variables and data types","description":"C++ from scratch, session 2: variables and data types.","thumbnailUrl":"https://iitbro.com/thumbs/cpp-2.jpg","uploadDate":"2026-11-01","duration":"PT32M","embedUrl":"https://www.youtube-nocookie.com/embed/VIDEO_ID"}
+{"@context":"https://schema.org","@type":"VideoObject","name":"Setup and first program","description":"C++ from scratch, session 1: setup and first program.","thumbnailUrl":"https://iitbro.com/thumbs/cpp-1.jpg","uploadDate":"2026-11-01","duration":"PT24M","embedUrl":"https://www.youtube-nocookie.com/embed/VIDEO_ID"}
 </script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="guest">
 <a class="skip" href="#main">Skip to content</a>
 <div class="app">
-
   <nav class="sidebar" aria-label="Main">
-    <div class="logo">iitbro</div>
-    <a class="nav-link" href="#">Ask BRO</a>
-    <div class="nav-label">LEARN</div>
-    <a class="nav-link" href="#">Tutorials</a>
-    <a class="nav-link" href="#">Notes</a>
-    <a class="nav-link active" href="index.html"><span>Sessions</span><span class="new">NEW</span></a>
-    <a class="nav-link" href="#">Chapter Weightage</a>
-    <div class="nav-label">PRACTICE</div>
-    <a class="nav-link" href="#">PYQs</a>
-    <a class="nav-link" href="#">Mock Tests</a>
-    <div class="nav-label">CONNECT</div>
-    <a class="nav-link" href="#">Events</a>
-    <a class="nav-link" href="#">MentorX</a>
+    <div class="side-top">
+      <a class="logo" href="index.html" aria-label="IIT Bro"><i>iit</i>bro</a>
+      <button class="collapse" type="button" aria-label="Collapse sidebar" data-collapse><svg class="i" aria-hidden="true"><use href="icons.svg#i-collapse"/></svg></button>
+    </div>
+    <div class="side-nav">
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-chat"/></svg><span class="t">Ask BRO</span></a>
+      <div class="nav-label">LEARN</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-book"/></svg><span class="t">Tutorials</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-notes"/></svg><span class="t">Notes</span></a>
+      <a class="nav-link active" href="index.html" aria-current="page"><svg class="i" aria-hidden="true"><use href="icons.svg#i-play"/></svg><span class="t">Sessions</span><span class="badge">NEW</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-chart"/></svg><span class="t">Chapter Weightage</span></a>
+      <div class="nav-label">PRACTICE</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-list"/></svg><span class="t">PYQs</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-clip"/></svg><span class="t">Mock Tests</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-file"/></svg><span class="t">Past Papers</span></a>
+      <div class="nav-label">PLAN</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-cap"/></svg><span class="t">College Predictor</span><span class="badge">NEW</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-swap"/></svg><span class="t">Marks vs Ranks</span></a>
+      <div class="nav-label">CONNECT</div>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-cal"/></svg><span class="t">Events</span><span class="badge">LIVE</span></a>
+      <a class="nav-link" href="#"><svg class="i" aria-hidden="true"><use href="icons.svg#i-users"/></svg><span class="t">MentorX</span></a>
+    </div>
+    <div class="side-foot">
+      <!-- TODO: replace with the real WhatsApp community invite link -->
+      <a class="join-wa" href="https://chat.whatsapp.com/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="icons.svg#i-whatsapp"/></svg><span class="t">Join community</span></a>
+      <a class="blog" href="#"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-blog"/></svg><span class="t">Blog</span></a>
+      <div class="copy">&copy; 2026 Upskill Leverage Private Limited</div>
+    </div>
   </nav>
 
-  <main class="main" id="main">
+  <div class="main">
     <header class="topbar">
-      <div class="crumbs"><a href="index.html">Sessions</a> / C++ from scratch / <strong>Session 2</strong></div>
-      <div class="topbar-right">
-        <a class="btn btn-ghost" href="#">Join community</a>
-        <a class="btn btn-primary guest-only" href="#" data-signin>Sign in</a>
-        <span class="avatar" title="Click to sign out" data-signout>R</span>
+      <div class="stream">
+        <span class="lbl">Study stream</span>
+        <div class="select">
+          <select aria-label="Study stream">
+            <option>Select Board / Competitive Exam</option>
+            <option>JEE Main &amp; Advanced</option>
+          </select>
+          <svg class="i" aria-hidden="true"><use href="icons.svg#i-down"/></svg>
+        </div>
+      </div>
+      <div class="top-right">
+        <a class="btn btn-primary btn-sm guest-only" href="#" data-signin>Sign in</a>
+        <button class="user-btn" type="button" aria-label="Account" title="Account (demo: click to sign out)" data-signout><svg class="i" aria-hidden="true"><use href="icons.svg#i-user"/></svg><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-down"/></svg></button>
       </div>
     </header>
 
-    <section class="watch">
-      <div class="player-col">
-        <div class="player">
-          <!-- Replace this placeholder with your video embed, e.g.
-               <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Session 2" allowfullscreen></iframe> -->
-          <div class="placeholder">
-            <div class="play-dot"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div>
-            Video player
+    <main class="content" id="main">
+
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html" style="display:inline-flex;align-items:center;gap:8px"><svg class="i" aria-hidden="true"><use href="icons.svg#i-left"/></svg>Sessions</a>
+        <svg class="i" aria-hidden="true"><use href="icons.svg#i-chev-r"/></svg><span>C++ from scratch</span>
+        <svg class="i" aria-hidden="true"><use href="icons.svg#i-chev-r"/></svg><b id="crumb-s">Session 1</b>
+      </nav>
+
+      <div class="watch">
+        <div class="main-col">
+          <div class="player">
+            <!-- Replace .ph with the real embed, e.g.
+                 <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Session video" allowfullscreen></iframe> -->
+            <div class="ph">
+              <div class="play-halo"><div class="play-dot"><svg class="i" aria-hidden="true"><use href="icons.svg#i-tri"/></svg></div></div>
+              The recording will play here
+            </div>
+            <div class="ctrl"><div class="track"></div><span id="time">0:00 / 24:00</span></div>
+          </div>
+
+          <div class="title-block">
+            <span class="eyebrow-sm" id="eyebrow">C++ FROM SCRATCH &middot; SESSION 1 OF 12</span>
+            <h1 id="s-title">Setup and first program</h1>
+            <div class="meta-row">
+              <span id="s-min">24 min</span>
+              <span class="free" id="s-free">Free to watch, no login</span>
+            </div>
+            <div><button class="btn btn-ghost btn-sm" type="button" data-copy-link><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-copy"/></svg><span>Copy link</span></button></div>
+          </div>
+
+          <div class="tabs-card glass">
+            <div class="tabs" role="tablist">
+              <button class="tab on" role="tab" type="button" data-target="tab-bro"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-chat"/></svg>Ask BRO</button>
+              <button class="tab" role="tab" type="button" data-target="tab-notes"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-file"/></svg>Notes</button>
+              <button class="tab" role="tab" type="button" data-target="tab-quiz"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-sparkle"/></svg>Quiz</button>
+              <button class="tab" role="tab" type="button" data-target="tab-code"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-code"/></svg>Code</button>
+            </div>
+
+            <div class="tab-body on" id="tab-bro">
+              <p>Stuck on something in this session? Ask BRO and get a hint or the full working.</p>
+              <div class="modes" role="group" aria-label="BRO mode">
+                <button class="mode on" type="button">Hints only</button>
+                <button class="mode" type="button">Full solution</button>
+              </div>
+              <label class="chat-input">
+                <input type="text" placeholder="Ask a doubt about this session..." aria-label="Ask a doubt about this session">
+                <button class="send" type="button" aria-label="Send"><svg class="i" aria-hidden="true"><use href="icons.svg#i-send"/></svg></button>
+              </label>
+            </div>
+
+            <div class="tab-body" id="tab-notes">
+              <div class="gated-content">
+                <p>Notes for this session (PDF): key points, common mistakes and a cheat sheet.</p>
+                <a class="btn btn-ghost" href="#"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-notes"/></svg>Download notes</a>
+              </div>
+              <div class="gate"><strong>Sign in to unlock this</strong><span>One tap with Google. Notes, quiz and code for every session are free once you are signed in.</span><button class="btn btn-white btn-sm" type="button" data-signin>Continue with Google</button></div>
+            </div>
+            <div class="tab-body" id="tab-quiz">
+              <div class="gated-content">
+                <p>5 questions and 1 small coding task to check what you learned.</p>
+                <a class="btn btn-primary" href="#">Start quiz</a>
+              </div>
+              <div class="gate"><strong>Sign in to unlock this</strong><span>One tap with Google. Notes, quiz and code for every session are free once you are signed in.</span><button class="btn btn-white btn-sm" type="button" data-signin>Continue with Google</button></div>
+            </div>
+            <div class="tab-body" id="tab-code">
+              <div class="gated-content">
+                <p>Starter code for this session. Run it in the browser.</p>
+                <a class="btn btn-ghost" href="#"><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-code"/></svg>Open editor</a>
+              </div>
+              <div class="gate"><strong>Sign in to unlock this</strong><span>One tap with Google. Notes, quiz and code for every session are free once you are signed in.</span><button class="btn btn-white btn-sm" type="button" data-signin>Continue with Google</button></div>
+            </div>
           </div>
         </div>
-        <h1>Session 2: Variables and data types</h1>
-        <div class="sub" style="font-size:14px;color:var(--muted)">Taken by [instructor name] · 32 min · Free to watch, no login</div>
-        <div class="chapters">
-          <button class="pill">0:00 Recap</button>
-          <button class="pill">4:10 Data types</button>
-          <button class="pill">18:30 Practice</button>
-          <button class="pill" data-copy-link>Copy link to this minute</button>
-        </div>
+
+        <aside class="side-col" aria-label="Course">
+          <section class="playlist glass">
+            <div class="pl-inner">
+              <div class="pl-head">C++ from scratch <span id="pl-count">1 / 12</span></div>
+              <div class="pl-body" id="pl-body"></div>
+            </div>
+          </section>
+
+          <a class="next glass" id="next-card" href="session.html?s=2">
+            <div class="info"><span class="tag">UP NEXT</span><b id="next-title">Session 2: Variables and data types</b><span id="next-sub">Free to watch</span></div>
+            <span class="round"><svg class="i" aria-hidden="true"><use href="icons.svg#i-chev-r"/></svg></span>
+          </a>
+
+          <section class="coins-card glass" aria-label="Coins">
+            <div class="coins-top">
+              <div class="coin-ico"><svg class="i" aria-hidden="true"><use href="icons.svg#i-coins"/></svg></div>
+              <div><b>Earn coins while you learn</b><p>Finish a session, take a quiz or invite a friend to earn coins. Spend them on Ask BRO and mock tests.</p></div>
+            </div>
+            <button class="coins-link guest-only" type="button" data-signin><svg class="i sm" aria-hidden="true"><use href="icons.svg#i-lock"/></svg>Sign in to start earning</button>
+            <div class="coins-bal user-only">Your balance: 500 coins</div>
+          </section>
+        </aside>
       </div>
 
-      <aside class="side-panel">
-        <div class="tabs" role="tablist">
-          <button class="tab on" role="tab" data-target="tab-bro">Ask BRO</button>
-          <button class="tab" role="tab" data-target="tab-notes">Notes</button>
-          <button class="tab" role="tab" data-target="tab-quiz">Quiz</button>
-          <button class="tab" role="tab" data-target="tab-code">Code</button>
-        </div>
-
-        <div class="tab-body on" id="tab-bro">
-          <div class="bubble me">Why does 5 / 2 give 2 and not 2.5 in C++?</div>
-          <div class="bubble bro">Both numbers are ints, so C++ does integer division. What would change if one of them was written as 5.0?</div>
-          <div class="row" style="gap:8px;align-items:center">
-            <span style="font-size:12px;color:var(--faint)">BRO MODE</span>
-            <button class="pill on" style="min-height:36px;font-size:13px;padding:0 12px">Hints Only</button>
-            <button class="pill" style="min-height:36px;font-size:13px;padding:0 12px">Full Solution</button>
-          </div>
-          <div class="chat-input">
-            <input class="input" type="text" aria-label="Ask about this part of the video" placeholder="Ask about this part of the video">
-            <button class="send" aria-label="Send">&#8593;</button>
-          </div>
-        </div>
-
-        <div class="tab-body" id="tab-notes">
-          <div class="gated-content">
-          <div class="sub" style="font-size:14px;color:var(--muted)">Session 2 notes (PDF): types, ranges, type casting, common mistakes.</div>
-          <a class="btn btn-ghost" href="#">Download notes</a>
-          </div>
-          <div class="gate">
-            <strong>Sign in to unlock this</strong>
-            <span>One tap with Google. Notes, quiz and code for every session are free once you are signed in.</span>
-            <button class="btn btn-white" data-signin>Continue with Google</button>
-          </div>
-        </div>
-        <div class="tab-body" id="tab-quiz">
-          <div class="gated-content">
-          <div class="sub" style="font-size:14px;color:var(--muted)">5 questions and 1 small coding task.</div>
-          <a class="btn btn-primary" href="#">Start quiz</a>
-          </div>
-          <div class="gate">
-            <strong>Sign in to unlock this</strong>
-            <span>One tap with Google. Notes, quiz and code for every session are free once you are signed in.</span>
-            <button class="btn btn-white" data-signin>Continue with Google</button>
-          </div>
-        </div>
-        <div class="tab-body" id="tab-code">
-          <div class="gated-content">
-          <div class="sub" style="font-size:14px;color:var(--muted)">Starter code for this session, run it in the browser.</div>
-          <a class="btn btn-ghost" href="#">Open editor</a>
-          </div>
-          <div class="gate">
-            <strong>Sign in to unlock this</strong>
-            <span>One tap with Google. Notes, quiz and code for every session are free once you are signed in.</span>
-            <button class="btn btn-white" data-signin>Continue with Google</button>
-          </div>
-        </div>
-
-      </aside>
-    </section>
-
-    <section class="lower">
-      <div class="list-col">
-        <h2>C++ from scratch</h2>
-        <div class="list">
-          <a href="#"><span><span class="done">&#10003;</span>1. Setup and first program</span><span class="dim">24 min</span></a>
-          <a class="now" href="session.html"><span>&#9654;&nbsp; 2. Variables and data types</span><span>Now playing</span></a>
-          <a href="#"><span class="dim">3. Operators and input</span><span class="lock">Sign in to watch</span></a>
-          <a href="#"><span class="dim">4. Loops</span><span class="lock">Sign in to watch</span></a>
-          <a href="#"><span class="dim">More sessions</span><span class="lock">Sign in to watch</span></a>
-        </div>
-      </div>
-      <div class="side-col">
-        <article class="card" style="flex:none">
-          <div class="tag purple">UP NEXT</div>
-          <div class="title" style="font-size:18px">Session 3: Operators and input</div>
-          <a class="btn btn-primary guest-only" href="#" data-signin>Sign in to continue</a>
-        </article>
-        <article class="card" style="flex:none">
-          <div class="title" style="font-size:16px">Stay in the loop</div>
-          <div class="sub" style="font-size:13px">Get the next live class and new sessions on WhatsApp.</div>
-          <div class="row" style="gap:10px">
-            <a class="btn btn-ghost" href="#">Join WhatsApp</a>
-            <a class="btn btn-ghost" href="#">Register for live class</a>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
+    </main>
+  </div>
 </div>
 <script src="app.js"></script>
 </body>

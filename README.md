@@ -1,23 +1,28 @@
-# IIT Bro Sessions page (prototype)
+# IIT Bro Sessions page (prototype v3)
 
-Static prototype of the new Sessions page: course list + session/video page.
-No build step. Plain HTML, CSS and a little JS.
+Static site: HTML, CSS and a little JS. No build step.
+Files: index.html, session.html, styles.css, app.js, icons.svg
 
-## Run locally
-    python3 -m http.server 8000     # then open http://localhost:8000/index.html
-    # or: npx serve .
+## Run locally (use a local server, not double-click: icons load from icons.svg)
+    npx serve .
+    # or: python -m http.server 8000   -> http://localhost:8000/index.html
 
-## Share a preview with the team (pick one)
-- **Netlify Drop:** drag this folder onto https://app.netlify.com/drop, you get a link in seconds.
-- **Vercel:** `npx vercel` in this folder (preview URL), `npx vercel --prod` to go live.
-- **GitHub Pages:** repo Settings > Pages > Deploy from branch `main` / root.
-Each gives a link that works on phones, so the team can review on real devices.
+## Deploy
+Push to GitHub; Vercel redeploys automatically.
 
-## Before launch checklist
-- [ ] Replace the video placeholder in `session.html` with the real embed
-- [ ] Replace the demo sign-in in `app.js` with real Google sign-in (the page already keys off `body.guest`)
-- [ ] Fill every `[placeholder]` and fix the `href="#"` links (about 12 on home, 20 on session)
-- [ ] Set real titles, descriptions, canonical URL and OG image per session page
-- [ ] Add a transcript under each video (this is what Google indexes)
-- [ ] Connect Ask BRO to the real backend
-- [ ] Add analytics events: visit, sign-up click, sign-up done, session started, quiz started, WhatsApp join
+## Changes in v3 (supervisor feedback)
+- Course filter now sits at the right of the "Courses" heading
+- Coins card moved into the session (course) page
+- "Join community" (WhatsApp) is in the left navbar
+- "Next live class" is a highlighted card under the courses
+- Session page: video, Ask BRO card and right column share the same top and bottom edges
+- Glass UI (blur, translucent cards, soft glow) on the shell, hero and cards
+
+## Before launch
+- [ ] Replace https://chat.whatsapp.com/ with the real community invite link (index.html, session.html)
+- [ ] Put the real video embed inside .player in session.html
+- [ ] Replace the demo sign-in in app.js (setSigned) with real Google sign-in
+- [ ] Replace SESSIONS placeholder data in app.js (titles, durations) with real data
+- [ ] Per-session titles, descriptions, canonical URLs, transcripts for SEO
+- [ ] Connect Ask BRO and the Notes / Quiz / Code links
+- [ ] Analytics events: visit, sign-up click, session started, WhatsApp join
